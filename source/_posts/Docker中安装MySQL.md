@@ -1,8 +1,8 @@
 ---
 title: Docker中安装MySQL
 date: 2025-03-07 02:47:15
-tags: [Docker, 数据库]
-categories: [安装指南]
+tags: [Docker, MySQL, 数据库]
+categories: [运维部署]
 ---
 
 # docker中安装mysql并使用

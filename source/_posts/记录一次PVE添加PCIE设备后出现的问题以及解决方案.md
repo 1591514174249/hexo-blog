@@ -1,8 +1,8 @@
 ---
 title: 记录一次PVE添加PCIE设备后出现的问题以及解决方案
 date: 2025-03-11 09:24:44
-tags: [虚拟机, PVE]
-categories: [问题讨论]
+tags: [PVE, 虚拟机, PCI, 排错]
+categories: [问题解决]
 ---
 
 # 记录一次PVE添加PCIE设备后出现的问题以及解决方案

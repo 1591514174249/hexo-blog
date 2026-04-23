@@ -1,8 +1,8 @@
 ---
 title: 将jar包打成docker镜像并部署在Linux上
 date: 2025-07-30 18:04:01
-tags: ['docker']
-categories: ['部署服务']
+tags: [Docker, Java, 部署]
+categories: [运维部署]
 ---
 
 # 将jar包打成docker镜像并部署在Linux上

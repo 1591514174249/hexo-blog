@@ -1,8 +1,8 @@
 ---
 title: LuckFox+4G模块联网方案
 date: 2025-11-06 18:46:15
-tags: ["Linux", "4G模块"]
-categories: [技术分享]
+tags: [Linux, 4G模块, 嵌入式]
+categories: [技术教程]
 ---
 
 

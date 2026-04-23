@@ -1,8 +1,8 @@
 ---
 title: Ubuntu22.04下Docker的安装
 date: 2025-03-07 01:59:15
-tags: ["虚拟机", "Docker"]
-categories: [安装指南]
+tags: [Docker, Ubuntu]
+categories: [技术教程]
 ---
 
 # Ubuntu 22.04 下 Docker 的安装
